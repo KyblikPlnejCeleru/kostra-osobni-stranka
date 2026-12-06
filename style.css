@@ -1,6 +1,12 @@
 /* Základní typografie a rozvržení */
 
 :root {
+  color-scheme: light;
+  --barva-textu: #111111;
+  --barva-pozadi: #ffffff;
+  --barva-oddelovac: #333333;
+  --barva-odkaz: #0645ad;
+  --barva-zamereni: #005fcc;
   font-family: Arial, sans-serif;
   font-size: 100%;
 }
@@ -9,8 +15,8 @@ body {
   max-width: 62.5rem;
   margin: 1.25rem auto;
   padding: 0.625rem;
-  color: #111111;
-  background: #ffffff;
+  color: var(--barva-textu);
+  background: var(--barva-pozadi);
   font-size: 1rem;
 }
 
@@ -55,24 +61,24 @@ table {
 th,
 td {
   padding: 0.5rem;
-  border: 0.0625rem solid #333333;
+  border: 0.0625rem solid var(--barva-oddelovac);
 }
 
 a {
-  color: #0645ad;
+  color: var(--barva-odkaz);
 }
 
 .skip-link {
   display: inline-block;
-  background: #ffffff;
-  color: #111111;
+  background: var(--barva-pozadi);
+  color: var(--barva-textu);
   padding: 0.625rem;
-  border: 0.125rem solid #111111;
+  border: 0.125rem solid var(--barva-textu);
 }
 
 a:focus-visible,
 [tabindex]:focus-visible {
-  outline: 0.1875rem solid #005fcc;
+  outline: 0.1875rem solid var(--barva-zamereni);
   outline-offset: 0.25rem;
 }
 
@@ -134,6 +140,14 @@ a:focus-visible,
 }
 
 @media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --barva-textu: #f5f5f5;
+    --barva-pozadi: #121212;
+    --barva-oddelovac: #b8b8b8;
+    --barva-odkaz: #8ab4f8;
+    --barva-zamereni: #a8c7fa;
+  }
 }
 
 @media (prefers-contrast: more) {
