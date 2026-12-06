@@ -66,6 +66,7 @@ td {
 
 a {
   color: var(--barva-odkaz);
+  transition: color 150ms ease, background-color 150ms ease;
 }
 
 .skip-link {
@@ -193,11 +194,38 @@ a:focus-visible,
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+nav a:hover {
+  background-color: var(--barva-zamereni);
+  color: var(--barva-pozadi);
+  text-decoration: underline;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  a,
+  nav a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
 }
 
 @media (forced-colors: active) {
+  nav a:hover,
+  a:focus-visible {
+    outline: 0.125rem solid Highlight;
+    outline-offset: 0.125rem;
+  }
 }
