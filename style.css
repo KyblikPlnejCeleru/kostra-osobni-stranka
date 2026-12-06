@@ -151,7 +151,46 @@ a:focus-visible,
 }
 
 @media (prefers-contrast: more) {
+  :root {
+    --barva-textu: #000000;
+    --barva-pozadi: #ffffff;
+    --barva-oddelovac: #000000;
+    --barva-odkaz: #000080;
+    --barva-zamereni: #000000;
+  }
 
+  body,
+  .card,
+  .skip-link,
+  table,
+  th,
+  td {
+    background-image: none;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125em;
+  }
+
+  th,
+  td {
+    border-width: 0.125rem;
+  }
+
+  .skip-link {
+    border-width: 0.1875rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --barva-textu: #ffffff;
+      --barva-pozadi: #000000;
+      --barva-oddelovac: #ffffff;
+      --barva-odkaz: #ffff00;
+      --barva-zamereni: #ffffff;
+    }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
