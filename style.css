@@ -182,15 +182,15 @@ a:focus-visible,
   .skip-link {
     border-width: 0.1875rem;
   }
+}
 
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --barva-textu: #ffffff;
-      --barva-pozadi: #000000;
-      --barva-oddelovac: #ffffff;
-      --barva-odkaz: #ffff00;
-      --barva-zamereni: #ffffff;
-    }
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --barva-textu: #ffffff;
+    --barva-pozadi: #000000;
+    --barva-oddelovac: #ffffff;
+    --barva-odkaz: #ffff00;
+    --barva-zamereni: #ffffff;
   }
 }
 
