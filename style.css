@@ -220,6 +220,10 @@ nav a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
+  .card {
+    background-color: var(--barva-pozadi);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
